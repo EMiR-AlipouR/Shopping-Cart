@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+
+:root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+
+}
+
+*{
+  box-sizing: border-box;
+}
+
+body {
+  
+  margin: auto;
+  padding:10px ;
+  max-width: 1200px;
+  max-height: 100vh;
+  /* background:#3b3b3b;
+  color: #ffff; */
+  background:#f9fafc;
+
+}
+
+a {
+ color: inherit;
+ text-decoration: inherit;
+}
+
